@@ -1,0 +1,80 @@
+{
+  "pack_type": "Dwarf Fortress normal legends GitHub pack",
+  "source_file": "region9-00250-01-01-legends.xml",
+  "created": "2026-08-28T09:50:21",
+  "max_part_mb": 20,
+  "original_size_mb": 356.67,
+  "output_size_mb": 134.21,
+  "reduction_percent": 62.37,
+  "invalid_xml_characters_removed": 48,
+  "counts": {
+    "regions": 605,
+    "underground_regions": 405,
+    "sites": 1582,
+    "artifacts": 5639,
+    "historical_figures": 58123,
+    "entities": 3333,
+    "historical_events": 473953,
+    "major_events": 66789,
+    "historical_event_collections": 29057,
+    "historical_eras": 1,
+    "written_contents": 38175,
+    "poetic_forms": 227,
+    "musical_forms": 218,
+    "dance_forms": 141
+  },
+  "files": [
+    {
+      "file": "01_world_01.jsonl",
+      "size_mb": 0.08
+    },
+    {
+      "file": "02_sites_01.jsonl",
+      "size_mb": 0.31
+    },
+    {
+      "file": "03_figures_01.jsonl",
+      "size_mb": 20.0
+    },
+    {
+      "file": "03_figures_02.jsonl",
+      "size_mb": 20.0
+    },
+    {
+      "file": "03_figures_03.jsonl",
+      "size_mb": 2.39
+    },
+    {
+      "file": "04_entities_01.jsonl",
+      "size_mb": 0.21
+    },
+    {
+      "file": "05_artifacts_01.jsonl",
+      "size_mb": 1.07
+    },
+    {
+      "file": "07_writings_01.jsonl",
+      "size_mb": 7.05
+    },
+    {
+      "file": "08_wars_battles_01.jsonl",
+      "size_mb": 14.44
+    },
+    {
+      "file": "09_event_index_01.jsonl",
+      "size_mb": 20.0
+    },
+    {
+      "file": "09_event_index_02.jsonl",
+      "size_mb": 20.0
+    },
+    {
+      "file": "09_event_index_03.jsonl",
+      "size_mb": 11.81
+    },
+    {
+      "file": "10_major_events_01.jsonl",
+      "size_mb": 16.85
+    }
+  ]
+}
