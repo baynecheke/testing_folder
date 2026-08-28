@@ -1,0 +1,64 @@
+{
+  "pack_type": "Dwarf Fortress Legends Plus six-part search pack",
+  "source_file": "region9-00250-01-01-legends_plus.xml",
+  "created": "2026-08-28T10:18:32",
+  "number_of_parts": 6,
+  "source_size_mb": 125.94,
+  "jsonl_total_size_mb": 86.92,
+  "total_records": 578679,
+  "section_counts": {
+    "artifacts": 5639,
+    "creature_raw": 1374,
+    "dance_forms": 141,
+    "entities": 3333,
+    "entity_populations": 279,
+    "historical_event_relationship_supplements": 197,
+    "historical_event_relationships": 130413,
+    "historical_events": 328985,
+    "historical_figures": 58123,
+    "identities": 5108,
+    "landmasses": 1,
+    "mountain_peaks": 36,
+    "musical_forms": 218,
+    "poetic_forms": 227,
+    "regions": 605,
+    "rivers": 3677,
+    "sites": 1582,
+    "underground_regions": 405,
+    "world_constructions": 159,
+    "world_metadata": 2,
+    "written_contents": 38175
+  },
+  "parts": [
+    {
+      "file": "legends_plus_01.jsonl",
+      "size_mb": 12.42,
+      "records": 92548
+    },
+    {
+      "file": "legends_plus_02.jsonl",
+      "size_mb": 12.42,
+      "records": 80140
+    },
+    {
+      "file": "legends_plus_03.jsonl",
+      "size_mb": 12.42,
+      "records": 78839
+    },
+    {
+      "file": "legends_plus_04.jsonl",
+      "size_mb": 12.42,
+      "records": 79273
+    },
+    {
+      "file": "legends_plus_05.jsonl",
+      "size_mb": 12.42,
+      "records": 79412
+    },
+    {
+      "file": "legends_plus_06.jsonl",
+      "size_mb": 24.83,
+      "records": 168467
+    }
+  ]
+}
